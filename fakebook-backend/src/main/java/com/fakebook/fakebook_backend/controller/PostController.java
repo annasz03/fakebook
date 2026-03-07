@@ -19,9 +19,7 @@ public class PostController {
 
     @PostMapping
     public Post createPost(@RequestBody Post post) {
-        System.out.println("POST kérés érkezett: " + post.getText());
         Post saved = postRepository.save(post);
-        System.out.println("Mentett post ID: " + saved.getId());
         return saved;
     }
 
