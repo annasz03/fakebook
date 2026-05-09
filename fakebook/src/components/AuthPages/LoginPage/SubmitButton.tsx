@@ -1,3 +1,6 @@
+
+import { Button } from 'primereact/button';
+        
 type SubmitButtonProps = {
   onClick: () => void;
 };
@@ -6,7 +9,7 @@ function SubmitButton({onClick}: SubmitButtonProps){
     return (
         <div>
             <div>
-            <button type="button" onClick={onClick}>Bejelentkezés</button>
+            <Button type="button" onClick={onClick}>Bejelentkezés</Button>
         </div>
         </div>
     )

@@ -1,0 +1,59 @@
+.fb-friends-page {
+  min-height: calc(100vh - 64px);
+  background: #f0f2f5;
+  padding: 24px 0;
+}
+
+.fb-friends-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.fb-friends-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fb-friend-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.fb-friend-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fb-friend-info h4 {
+  margin: 0;
+  color: #1c1e21;
+}
+
+.fb-friend-info p {
+  margin: 4px 0 0;
+  color: #65676b;
+  font-size: 0.9rem;
+}
+
+.fb-friend-actions {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .fb-friend-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .fb-friend-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

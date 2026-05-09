@@ -14,6 +14,7 @@ interface RegisterFormProps {
   setUsername: (value: string) => void;
   setBirth: (value: string) => void;
   setPassword: (value: string) => void;
+  setProfilePicture: (file: File | null) => void;
 }
 
 function RegisterForm({
@@ -30,12 +31,14 @@ function RegisterForm({
   setGender,
   setUsername,
   setBirth,
-  setPassword
+  setPassword,
+  setProfilePicture
 }: RegisterFormProps) {
 
   return (
     <div>
       <input
+        className="form-control"
         type="text"
         placeholder="firstname"
         value={firstName}
@@ -43,6 +46,7 @@ function RegisterForm({
       />
     <p />
       <input
+        className="form-control"
         type="text"
         placeholder="lastname"
         value={lastName}
@@ -50,6 +54,7 @@ function RegisterForm({
       />
     <p />
       <input
+        className="form-control"
         type="text"
         placeholder="email"
         value={email}
@@ -57,6 +62,7 @@ function RegisterForm({
       />
     <p />
       <select
+        className="form-control"
         value={gender}
         onChange={(e) => setGender(e.target.value)}
         >
@@ -67,6 +73,7 @@ function RegisterForm({
         </select>
     <p />
       <input
+        className="form-control"
         type="text"
         placeholder="username"
         value={username}
@@ -74,16 +81,25 @@ function RegisterForm({
       />
     <p />
       <input
+        className="form-control"
         type="date"
         value={birth}
         onChange={(e) => setBirth(e.target.value)}
       />
     <p />
       <input
+        className="form-control"
         type="password"
         placeholder="password"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
+      />
+    <p />
+      <input
+        className="form-control"
+        type="file"
+        accept="image/*"
+        onChange={(e) => setProfilePicture(e.target.files ? e.target.files[0] : null)}
       />
     </div>
   );

@@ -1,0 +1,29 @@
+.notification-panel {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  z-index: 1100;
+  background: white;
+  border: 1px solid #dcdcdc;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.notification-item {
+  transition: background-color 0.15s ease;
+}
+
+.notification-item:hover {
+  background-color: #e9f2ff;
+}
+
+.notification-unread {
+  font-weight: 600;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(30%, -30%);
+}

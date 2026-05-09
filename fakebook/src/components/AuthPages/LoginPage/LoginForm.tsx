@@ -10,6 +10,7 @@ function LoginForm({email, password,setEmail, setPassword}: LoginFormProps){
     return (
         <div>
             <input
+                className="form-control"
                 type="text"
                 placeholder="email"
                 value={email}
@@ -18,10 +19,11 @@ function LoginForm({email, password,setEmail, setPassword}: LoginFormProps){
                 <p></p>
 
              <input
-                type="text"
+                className="form-control"
+                type="password"
                 placeholder="password"
                 value={password}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => setPassword(e.target.value)}
             />   
         </div>
     )
